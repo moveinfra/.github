@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: https://github.com/moveinfra/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately, not in a public issue.
+  - name: Moving to an EU cloud?
+    url: https://moveinfra.eu/?ref=github#call
+    about: Book a free call with MoveInfra.
